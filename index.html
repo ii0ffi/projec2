@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Car System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <h2>🚗 النظام</h2>
+
+    <button onclick="showSection('cars')">السيارات</button>
+    <button onclick="showSection('buy')">شراء</button>
+    <button onclick="showSection('sell')">بيع</button>
+    <button onclick="showSection('reports')">تقارير</button>
+
+    <button onclick="logout()">خروج</button>
+  </aside>
+
+  <main class="main">
+
+    <section id="cars" class="active">
+      <h2>السيارات</h2>
+      <input id="carName" placeholder="اسم">
+      <input id="carPrice" placeholder="سعر">
+      <button onclick="addCar()">إضافة</button>
+      <div id="carList" class="grid"></div>
+    </section>
+
+    <section id="buy">
+      <h2>شراء</h2>
+      <input id="buyName" placeholder="اسمك">
+      <input id="buyCar" placeholder="السيارة">
+      <button onclick="buyCar()">شراء</button>
+    </section>
+
+    <section id="sell">
+      <h2>بيع</h2>
+      <input id="sellName" placeholder="اسمك">
+      <input id="sellCar" placeholder="السيارة">
+      <input id="sellPrice" placeholder="السعر">
+      <button onclick="sellCar()">بيع</button>
+    </section>
+
+    <section id="reports">
+      <h2>تقارير</h2>
+      <button onclick="generateReport()">عرض</button>
+      <p id="reportData"></p>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
